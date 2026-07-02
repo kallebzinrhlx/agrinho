@@ -1,0 +1,52 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#7ec850;
+    text-align:center;
+}
+
+h1{
+    color:white;
+}
+
+#hud{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    font-size:22px;
+    color:white;
+    margin-bottom:10px;
+}
+
+#game{
+    width:800px;
+    height:500px;
+    margin:auto;
+    background:linear-gradient(#87ceeb,#5bbd3f);
+    border:4px solid white;
+    position:relative;
+    overflow:hidden;
+}
+
+#player{
+    position:absolute;
+    bottom:10px;
+    left:380px;
+    font-size:40px;
+}
+
+.bullet{
+    position:absolute;
+    color:red;
+    font-size:25px;
+}
+
+.enemy{
+    position:absolute;
+    font-size:35px;
+}
+
+.good{
+    position:absolute;
+    font-size:35px;
+}
